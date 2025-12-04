@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Piston.Test/1.0.0": {
+        "dependencies": {
+          "Piston.Model": "1.0.0"
+        },
+        "runtime": {
+          "Piston.Test.dll": {}
+        }
+      },
+      "Piston.Model/1.0.0": {
+        "runtime": {
+          "Piston.Model.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Piston.Test/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Piston.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,12 @@
+C:\PistonProject\Piston.Model\bin\Debug\net6.0\Piston.Model.deps.json
+C:\PistonProject\Piston.Model\bin\Debug\net6.0\Piston.Model.dll
+C:\PistonProject\Piston.Model\bin\Debug\net6.0\Piston.Model.pdb
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.csproj.AssemblyReference.cache
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.AssemblyInfoInputs.cache
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.AssemblyInfo.cs
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.csproj.CoreCompileInputs.cache
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.dll
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\refint\Piston.Model.dll
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\Piston.Model.pdb
+C:\PistonProject\Piston.Model\obj\Debug\net6.0\ref\Piston.Model.dll
